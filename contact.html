@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — KIM CHANMI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">Kim <span>Chan</span>mi</a>
+      <ul class="nav__links">
+        <li><a href="index.html" class="nav__link">Home</a></li>
+        <li><a href="works.html" class="nav__link">Works</a></li>
+        <li><a href="about.html" class="nav__link">About</a></li>
+        <li><a href="contact.html" class="nav__link active">Contact</a></li>
+        <li><a href="contact.html" class="nav__cta">Hire Me</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero__inner">
+      <div class="page-hero__num">04</div>
+      <h1 class="page-hero__title">Let's<br><em>Talk</em></h1>
+      <p class="page-hero__sub">새로운 프로젝트나 협업 기회에 대해 이야기 나눠요.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Info -->
+        <div class="contact-info">
+          <div class="availability" style="margin-bottom:40px;">
+            <div class="availability__dot"></div>
+            <span class="availability__text">현재 프리랜서 프로젝트 수락 중</span>
+          </div>
+
+          <a href="mailto:hello@chanmikim.com" class="contact-email-link">
+            hello@chanmikim.com
+          </a>
+
+          <div class="contact-detail">
+            <div class="contact-detail__label">Location</div>
+            <div class="contact-detail__val">Seoul, South Korea<br>원격 협업 가능</div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-detail__label">Response Time</div>
+            <div class="contact-detail__val">보통 24시간 이내에 답변합니다</div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-detail__label">Available For</div>
+            <div class="contact-detail__val">
+              프리랜서 프로젝트<br>
+              파트타임 컨설팅<br>
+              디자인 멘토링<br>
+              풀타임 포지션
+            </div>
+          </div>
+
+          <div style="margin-top:48px;">
+            <div class="contact-detail__label" style="margin-bottom:20px;">Social</div>
+            <div class="social-links">
+              <a href="#" class="social-link">
+                <div class="social-link__icon">Be</div>
+                <span>Behance</span>
+              </a>
+              <a href="#" class="social-link">
+                <div class="social-link__icon">Dr</div>
+                <span>Dribbble</span>
+              </a>
+              <a href="#" class="social-link">
+                <div class="social-link__icon">Li</div>
+                <span>LinkedIn</span>
+              </a>
+              <a href="#" class="social-link">
+                <div class="social-link__icon">Ig</div>
+                <span>Instagram</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div class="contact-form">
+          <div class="section-eyebrow" style="margin-bottom:32px;">Send a Message</div>
+          <form id="contactForm" onsubmit="handleSubmit(event)">
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="name">Name</label>
+                <input class="form-input" type="text" id="name" name="name" placeholder="Your name" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="email">Email</label>
+                <input class="form-input" type="email" id="email" name="email" placeholder="your@email.com" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="subject">Subject</label>
+              <input class="form-input" type="text" id="subject" name="subject" placeholder="Project inquiry, Collaboration, etc.">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="budget">Budget (Optional)</label>
+              <input class="form-input" type="text" id="budget" name="budget" placeholder="예산 범위를 알려주세요">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="message">Message</label>
+              <textarea class="form-textarea" id="message" name="message" placeholder="프로젝트에 대해 자세히 설명해 주세요..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary form-submit">
+              Send Message →
+            </button>
+          </form>
+          <div id="successMsg" style="display:none; margin-top:24px; padding:24px; background:var(--blue-light); border-left:4px solid var(--blue);">
+            <div style="font-size:14px;font-weight:700;color:var(--blue);margin-bottom:8px;">메시지가 전송되었습니다!</div>
+            <div style="font-size:14px;font-weight:300;color:var(--gray-500);">빠른 시일 내에 답변 드리겠습니다. 감사합니다.</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section style="background:var(--black);padding:80px 0;">
+    <div class="container" style="text-align:center;">
+      <div style="font-size:11px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--blue);margin-bottom:24px;display:flex;align-items:center;justify-content:center;gap:12px;">
+        <span style="width:24px;height:2px;background:var(--blue);display:inline-block;"></span>
+        Let's Create Together
+        <span style="width:24px;height:2px;background:var(--blue);display:inline-block;"></span>
+      </div>
+      <h2 style="font-size:clamp(36px,5vw,64px);font-weight:900;color:var(--white);letter-spacing:-0.02em;text-transform:uppercase;line-height:1;margin-bottom:32px;">
+        다음 프로젝트를<br>함께 만들어봐요
+      </h2>
+      <a href="mailto:hello@chanmikim.com" class="btn btn--primary" style="font-size:14px;padding:18px 40px;">
+        이메일 보내기 →
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <div class="footer__logo">Kim <span>Chan</span>mi</div>
+          <p class="footer__tagline">Product & UX Designer based in Seoul, Korea. Open to new opportunities.</p>
+        </div>
+        <div>
+          <div class="footer__col-title">Navigation</div>
+          <ul class="footer__links">
+            <li><a href="index.html" class="footer__link">Home</a></li>
+            <li><a href="works.html" class="footer__link">Works</a></li>
+            <li><a href="about.html" class="footer__link">About</a></li>
+            <li><a href="contact.html" class="footer__link">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer__col-title">Social</div>
+          <ul class="footer__links">
+            <li><a href="#" class="footer__link">Behance</a></li>
+            <li><a href="#" class="footer__link">Dribbble</a></li>
+            <li><a href="#" class="footer__link">LinkedIn</a></li>
+            <li><a href="#" class="footer__link">Instagram</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer__col-title">Contact</div>
+          <ul class="footer__links">
+            <li><a href="mailto:hello@chanmikim.com" class="footer__link">hello@chanmikim.com</a></li>
+            <li><span class="footer__link">Seoul, Korea</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span class="footer__copy">© 2025 Kim Chanmi. All rights reserved.</span>
+        <a href="mailto:hello@chanmikim.com" class="footer__email">hello@chanmikim.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 20);
+    });
+
+    function handleSubmit(e) {
+      e.preventDefault();
+      document.getElementById('contactForm').style.display = 'none';
+      document.getElementById('successMsg').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
